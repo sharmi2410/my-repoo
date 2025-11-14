@@ -1,0 +1,157 @@
+/* 🌈 Global Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+  color: #fff;
+  background-attachment: fixed;
+}
+
+/* 🔝 Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+nav h1 {
+  font-size: 28px;
+  color: #f3c614;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+nav ul li a:hover {
+  color: #f3c614;
+}
+
+/* 🏠 Sections */
+section {
+  padding: 60px 80px;
+  text-align: center;
+  background: rgba(255,255,255,0.1);
+  margin: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+}
+
+/* 💬 About */
+#about {
+  background: rgba(0,0,0,0.6);
+  line-height: 1.8;
+  text-align: justify;
+}
+#about h2 {
+  color: #f3c614;
+  text-align: center;
+}
+#about p {
+  font-size: 17px;
+  margin: 15px 0;
+}
+
+/* 🛒 Products */
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.product {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s, background 0.3s;
+}
+.product:hover {
+  transform: translateY(-8px);
+  background: rgba(255,255,255,0.25);
+}
+.product img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.product h3 {
+  margin: 10px 0 5px;
+  color: #f3c614;
+}
+.product button {
+  background: #f3c614;
+  color: #000;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.product button:hover {
+  background: #fff;
+}
+
+/* ❤️ Wishlist */
+#wishlist ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+#wishlist ul li {
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 8px;
+  margin: 8px auto;
+  width: 50%;
+  font-size: 16px;
+}
+
+/* 📩 Forms */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+form input, form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f3c614;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+form button:hover {
+  background: #fff;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  section { padding: 40px 20px; }
+  nav { flex-direction: column; }
+  nav ul { flex-wrap: wrap; justify-content: center; }
+  #wishlist ul li { width: 90%; }
+}

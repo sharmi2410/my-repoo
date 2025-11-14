@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - Your Online Shopping Destination</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- 🔝 Navbar -->
+  <nav>
+    <h1>ShopEase</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#wishlist">Wishlist</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🏠 Home -->
+  <section id="home">
+    <h2>Welcome to ShopEase</h2>
+    <p>Discover the latest gadgets, fashion trends, and home essentials — all in one place. 
+    Experience the comfort of shopping from anywhere with unbeatable offers and lightning-fast delivery.</p>
+  </section>
+
+  <!-- 🛒 Products -->
+  <section id="products">
+    <div class="product">
+      <img src="https://img.freepik.com/premium-photo/wireless-headphones-custom-design_985323-2112.jpg" alt="Product 1">
+      <h3>Wireless Headphones</h3>
+      <p>Experience premium sound and comfort all day long.</p>
+      <button onclick="addToWishlist('Wireless Headphones')">Add to Wishlist</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Product 2">
+      <h3>Modern Footwear</h3>
+      <p>Walk with style and comfort — designed for every step.</p>
+      <button onclick="addToWishlist('Modern Footwear')">Add to Wishlist</button>
+    </div>
+
+    <div class="product">
+      <img src="https://i5.walmartimages.com/seo/Women-s-Smart-Watch-1-83-Inch-Wireless-Smart-Watch-for-Android-iPhone-IP67-Waterproof-Outdoor-Fitness-Tracker-with-AI-Voice-Message-Reminder-Pink_fe322c1b-dbba-4248-add7-e01f2b23a7c4.69176071d48ca846e9dfa963f540771e.jpeg" alt="Product 3">
+      <h3>Smart Watch</h3>
+      <p>Track your health, calls, and messages at a glance.</p>
+      <button onclick="addToWishlist('Smart Watch')">Add to Wishlist</button>
+    </div>
+  </section>
+
+  <!-- ❤️ Wishlist -->
+  <section id="wishlist">
+    <h2>Your Wishlist</h2>
+    <ul id="wishlistItems"></ul>
+  </section>
+
+  <!-- 💬 About -->
+  <section id="about">
+    <h2>About ShopEase</h2>
+    <p>Founded with a mission to bring happiness to your doorstep, ShopEase offers a curated selection of top-quality products at affordable prices. We believe that online shopping should be fast, simple, and fun — that’s why we’ve built a platform that makes your experience seamless from browse to checkout.</p>
+    <p>Our team is passionate about technology, customer satisfaction, and innovation. With trusted vendors and 24/7 customer support, ShopEase continues to redefine the digital shopping experience in India and beyond.</p>
+    <p><b>Our Promise:</b> Great deals, genuine products, and delivery you can depend on!</p>
+  </section>
+
+  <!-- 🔐 Login -->
+  <section id="login">
+    <h2>Login to Your Account</h2>
+    <form onsubmit="return validateLogin()">
+      <input type="email" id="loginEmail" placeholder="Enter Email" required>
+      <input type="password" id="loginPassword" placeholder="Enter Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- 🧾 Register -->
+  <section id="register">
+    <h2>Create Your ShopEase Account</h2>
+    <form onsubmit="return validateRegister()">
+      <input type="text" id="username" placeholder="Full Name" required>
+      <input type="email" id="regEmail" placeholder="Email Address" required>
+      <input type="password" id="regPassword" placeholder="Password (min 6 characters)" required>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- 📞 Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! For queries or support, please reach out using the form below.</p>
+    <form onsubmit="return validateContact()">
+      <input type="text" id="contactName" placeholder="Your Name" required>
+      <input type="email" id="contactEmail" placeholder="Your Email" required>
+      <textarea id="contactMessage" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
